@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-In my downtime, I created a Tamagotchi-inspired desk companion nicknamed I.R.I.S. This prototype consists of three main modes including "WORK," "READ," and "CHILL." WORK mode features a 30-minute timer with a built in alarm that plays once the timer is up. READ and CHILL are similar in that both have looped, standby animations that run whenever I decide to read or listen to music at my desk.
+In my downtime, I created a Tamagotchi-inspired desk companion nicknamed I.R.I.S. This prototype consists of three main modes including "WORK," "READ," and "CHILL." WORK mode features a 30-minute timer with a built-in alarm that plays once the timer is up. READ and CHILL are similar in that both have looped, standby animations that run whenever I decide to read or listen to music at my desk.
 
 I.R.I.S. has motion-sensing technology through an infrared obstacle detection module such that the wave of a hand will turn the system on. To turn everything off, both pushbuttons are simply pushed simultaneously. All animations are displayed on a 0.96" SSD1306 OLED display module, and the program is run on an ESP32 microcontroller. I wrote this project's program in C++ within Arduino IDE.
 
